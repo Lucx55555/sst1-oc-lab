@@ -1,0 +1,39 @@
+SST-1 OC LAB | PROJETO ACADEMICO
+================================
+
+COMO EXECUTAR PELO VS CODE
+
+1. Extraia a pasta voodoo_sst1_lab.
+2. Abra essa pasta no Visual Studio Code (Arquivo > Abrir Pasta).
+3. Aceite as extensoes Python recomendadas, se o VS Code solicitar.
+4. Abra Executar e Depurar.
+5. Selecione "Executar SST-1 OC Lab (F5)" e pressione F5.
+
+O VS Code prepara o ambiente automaticamente. Na primeira execucao, precisa
+baixar as bibliotecas pela internet. Nao e necessario digitar comandos no
+PowerShell.
+
+ALTERNATIVA
+
+Dê duplo clique em INICIAR.bat para iniciar o painel sem abrir o VS Code.
+
+REQUISITO
+
+Python 3.15, 3.14, 3.13, 3.12 ou 3.11 (64 bits). Python 3.15 funciona
+com as versoes atualizadas de Streamlit e PyArrow usadas nesta entrega.
+
+O BANCO JA ESTA INCLUIDO
+
+O arquivo data\voodoo_sim.db acompanha a entrega e ja possui 5 perfis de
+overclock e 13 benchmarks de demonstracao. Nao precisa instalar XAMPP, WAMP,
+MySQL ou qualquer servidor de banco de dados.
+
+- Comece pela aba "Comece aqui".
+- Carregue os perfis no menu lateral.
+- Compare as configuracoes no painel de engenharia.
+- Execute um benchmark simulado.
+- Confira o resultado na aba "Historico".
+- Consulte "Perfis salvos" e "Metodologia".
+
+Observacao: o programa e um simulador matematico. FPS, temperatura, potencia
+e estabilidade sao estimativas do modelo, nao medicoes feitas em uma placa real.
