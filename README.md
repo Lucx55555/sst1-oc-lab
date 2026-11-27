@@ -95,8 +95,6 @@ O arquivo `data/voodoo_sim.db` acompanha a entrega e já está populado com **5 
 
 **Não é necessário importar um arquivo SQL ou executar comandos MySQL.** Para preservar os dados da avaliação, mantenha o arquivo `data/voodoo_sim.db` junto com o projeto. Para fazer uma cópia de segurança, feche a aplicação e copie esse arquivo para outro local.
 
-Para instruções adicionais de demonstração e avaliação, consulte [`GUIA_DE_AVALIACAO.md`](GUIA_DE_AVALIACAO.md).
-
 ## 📚 Referências
 
 As referências abaixo foram utilizadas como material de consulta histórica e técnica para contextualizar a placa, sua arquitetura e relatos de overclock. Os resultados numéricos gerados pelo programa continuam sendo estimativas do modelo desenvolvido para este projeto.
